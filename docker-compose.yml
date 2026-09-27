@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  oracle-19c:
+    image: doctorkirk/oracle-19c
+    container_name: oracle-19c
+    environment:
+      - ORACLE_SID=orcl
+      - ORACLE_PWD=password
+    ports:
+      - "1521:1521"
+    volumes:
+      - C:\oracle19:/opt/oracle/oradata
